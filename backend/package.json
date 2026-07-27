@@ -72,7 +72,7 @@
   },
   "devDependencies": {
     "@nestjs/cli": "^10.2.1",
-    "@nestjs/schematics": "^10.0.3",
+    "@nestjs/schematics": "^11.1.0",
     "@nestjs/testing": "^11.1.28",
     "@types/bcrypt": "^5.0.2",
     "@types/express": "^5.0.6",
